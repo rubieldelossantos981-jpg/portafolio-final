@@ -1,0 +1,503 @@
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portal Estudiantil UCE</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">UCE <span>UNIVERSIDAD CENTRAL DEL ESTE</span></div>
+
+    <div class="student">
+      <img src="img/perfil.jpg" alt="Foto de perfil" class="avatar">
+      <div>
+        <strong>Rubiel Moisés</strong>
+        <small>Estudiante</small>
+      </div>
+    </div>
+
+    <nav>
+      <button class="nav-link active" data-page="inicio">⌂ Inicio</button>
+      <button class="nav-link" data-page="perfil">♙ Mi perfil</button>
+      <button class="nav-link" data-page="asignaturas">▤ Mis Asignaturas</button>
+      <button class="nav-link" data-page="notificaciones">♢ Notificaciones</button>
+      <button class="nav-link" data-page="documentos">▧ Servicios</button>
+      <button class="nav-link" data-page="horario">◷ Horario</button>
+      <button class="nav-link" data-page="calificaciones">▥ Calificaciones</button>
+      <button class="nav-link" data-page="cuenta">$ Estado de cuenta</button>
+      <button class="nav-link" data-page="eva">◈ Dimensiones del EVA</button>
+    </nav>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <button id="menuToggle" class="menu-toggle">☰</button>
+      <span>Portal estudiantil / <b id="currentSection">Inicio</b></span>
+      <span class="user-name">Rubiel de los Santos</span>
+    </header>
+
+    <div class="content">
+      <section class="page active" id="page-inicio">
+        <p class="eyebrow">PORTAL DEL ESTUDIANTE</p>
+        <h1>Bienvenido</h1>
+        <p class="muted">Consulta tus asignaturas y accede a tus aulas virtuales.</p>
+
+        <div class="hero">
+          <div>
+            <small>UNIVERSIDAD CENTRAL DEL ESTE</small>
+            <h2>Tu espacio universitario</h2>
+            <p>Accede rápidamente a tus servicios académicos.</p>
+            <button class="primary" data-go="asignaturas">Ver mis asignaturas →</button>
+          </div>
+          <strong class="hero-logo">UCE</strong>
+        </div>
+
+        <h2>Resumen académico</h2>
+        <div class="stats">
+          <article><strong>4</strong><span>Asignaturas</span></article>
+          <article><strong>2</strong><span>Aulas disponibles</span></article>
+          <article><strong>2</strong><span>Notificaciones</span></article>
+        </div>
+
+        <h2>Mis aulas virtuales</h2>
+        <div class="courses">
+          <article class="course">
+            <span class="code">EDV-001-1</span>
+            <h3>Entorno virtual de aprendizaje</h3>
+            <p>Profesor: Alexander Flemmy Piña Guerrero</p>
+            <a href="https://moodle.uce.edu.do/course/view.php?id=71857" target="_blank" rel="noopener">Entrar al aula ↗</a>
+          </article>
+          <article class="course">
+            <span class="code">ING-001-1</span>
+            <h3>Introducción a la Ingeniería</h3>
+            <p>Profesor: Miguel Ángel Ferrer Mesa</p>
+            <a href="https://moodle.uce.edu.do/course/view.php?id=71385" target="_blank" rel="noopener">Entrar al aula ↗</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="page" id="page-perfil">
+        <p class="eyebrow">CUENTA</p>
+        <h1>Mi perfil</h1>
+        <div class="panel profile">
+          <img src="img/perfil.jpg" alt="Foto de perfil" class="avatar big">
+          <h2>RUBIEL MOISES DE LOS SANTOS ROSADO</h2>
+          <p><b>Matrícula:</b> 2024-4450</p>
+          <p><b>Carrera:</b> INGENIERÍA EN CIBERSEGURIDAD</p>
+          <p><b>Correo:</b> rd2024-4450@uce.edu.do</p>
+          <p><b>Cuatrimestre:</b> Primer cuatrimestre</p>
+        </div>
+      </section>
+
+      <section class="page" id="page-asignaturas">
+        <p class="eyebrow">ACADEMIA</p>
+        <h1>Mis asignaturas</h1>
+        <input id="courseSearch" type="search" placeholder="Buscar asignatura...">
+        <div class="panel table-wrap">
+          <table>
+            <thead><tr><th>Código</th><th>Asignatura</th><th>Docente</th><th>Aula</th></tr></thead>
+            <tbody id="courseRows">
+              <tr data-search="edv entorno virtual aprendizaje"><td>EDV-001-1</td><td>Entorno virtual de aprendizaje</td><td>Alexander Flemmy Piña Guerrero</td><td><a href="https://moodle.uce.edu.do/course/view.php?id=71857" target="_blank" rel="noopener">Abrir aula ↗</a></td></tr>
+              <tr data-search="fis fisica general"><td>FIS-011-2</td><td>Física General</td><td>Alejandro Mateo Jimenez</td><td>Pendiente</td></tr>
+              <tr data-search="mat matematica"><td>MAT-019-1</td><td>Matemática</td><td>Manolo Alberto Ventura</td><td>Pendiente</td></tr>
+              <tr data-search="ing introduccion ingenieria"><td>ING-001-1</td><td>Introducción a la Ingeniería</td><td>Miguel Ángel Ferrer Mesa</td><td><a href="https://moodle.uce.edu.do/course/view.php?id=71385" target="_blank" rel="noopener">Abrir aula ↗</a></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="page" id="page-notificaciones">
+        <p class="eyebrow">ACTUALIZACIONES</p>
+        <h1>Notificaciones</h1>
+        <div class="panel">
+          <h3>Bienvenido al portal estudiantil</h3>
+          <p>Desde aquí puedes consultar tus asignaturas y abrir tus aulas virtuales.</p>
+          <hr>
+          <h3>Aulas virtuales</h3>
+          <p>Los accesos de Entorno Virtual e Introducción a la Ingeniería están disponibles.</p>
+        </div>
+      </section>
+
+      <section class="page" id="page-documentos">
+        <p class="eyebrow">RECURSOS</p>
+        <h1>Servicios</h1>
+        <div class="panel links">
+          <a href="https://www.uce.edu.do/" target="_blank" rel="noopener">Sitio oficial UCE ↗</a>
+          <a href="https://office365.uce.edu.do/" target="_blank" rel="noopener">Office 365 ↗</a>
+          <a href="https://www.uce.edu.do/uce-virtual/" target="_blank" rel="noopener">UCE Virtual ↗</a>
+          <a href="https://intranet-0jcyogo4v7se1mwa.uce.edu.do/uce_virtual/Portafolio_Estudiante/SitePages/Reportes.aspx">Reportes ↗</a>
+          <a href="https://intranet-0jcyogo4v7se1mwa.uce.edu.do/uce_virtual/Portafolio_Estudiante/SitePages/Documentación.aspx">Documentación ↗</a>
+          <a href="https://intranet-0jcyogo4v7se1mwa.uce.edu.do/uce_virtual/Portafolio_Estudiante/SitePages/Aplicaciones.aspx">Aplicaciones ↗</a>
+          <a href="https://universidaduce-my.sharepoint.com/?source=waffle">Onedrive ↗</a>  
+        </div>
+      </section>
+
+      <section class="page" id="page-horario">
+
+  <div class="schedule-container">
+
+    <div class="schedule-title">
+      Horario de asignaturas
+    </div>
+
+    <div class="schedule-options">
+      <label>
+        <input type="radio" name="tipo-horario" checked>
+        Oficializadas
+      </label>
+
+      <label>
+        <input type="radio" name="tipo-horario">
+        No oficializadas
+      </label>
+    </div>
+
+    <div class="schedule-day">
+      <div class="day-title">Lunes</div>
+
+      <div class="class-item">
+        17:00 - 19:00 AULA VIRTUAL 002
+        (MAT-019-1 MATEMÁTICA BÁSICA)
+      </div>
+    </div>
+
+    <div class="schedule-day">
+      <div class="day-title">Martes</div>
+
+      <div class="class-item">
+        19:00 - 20:00 RSJ-308
+        (EDV-001-1 ENTORNO VIRTUAL DE APRENDIZAJE)
+      </div>
+    </div>
+
+    <div class="schedule-day">
+      <div class="day-title">Miércoles</div>
+
+      <div class="class-item">
+        15:00 - 18:00 RSJ-104
+        (MAT-019-1 MATEMÁTICA BÁSICA)
+      </div>
+    </div>
+
+    <div class="schedule-day">
+      <div class="day-title">Jueves</div>
+
+      <div class="class-item">
+        14:00 - 17:00 AULA VIRTUAL 002
+        (FIS-011-2 FÍSICA GENERAL)
+      </div>
+
+      <div class="class-item">
+        20:00 - 23:00 AULA VIRTUAL 002
+        (EDV-001-1 ENTORNO VIRTUAL DE APRENDIZAJE)
+      </div>
+    </div>
+
+    <div class="schedule-day">
+      <div class="day-title">Viernes</div>
+
+      <div class="class-item">
+        21:00 - 23:00 CAMPO-1
+        (FIS-011-2 FÍSICA GENERAL)
+      </div>
+    </div>
+
+    <div class="schedule-day">
+      <div class="day-title">Sábados</div>
+
+      <div class="class-item">
+        11:00 - 12:00 RSJ-104
+        (ING-001-1 INTRODUCCIÓN A LA INGENIERÍA)
+      </div>
+
+      <div class="class-item">
+        12:00 - 15:00 AULA VIRTUAL 002
+        (EDV-001-1 ENTORNO VIRTUAL DE APRENDIZAJE)
+      </div>
+
+      <div class="class-item">
+        16:00 - 18:00 RSJ-104
+        (ING-001-1 INTRODUCCIÓN A LA INGENIERÍA)
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+      <section class="page" id="page-calificaciones">
+        <p class="eyebrow">ACADEMIA</p>
+        <h1>Calificaciones</h1>
+        <p class="muted">Consulta tus calificaciones por asignatura.</p>
+
+  <div class="grades-container">
+
+    <h3>Calificaciones</h3>
+
+    <div class="grades-filters">
+      <select id="academic-year">
+        <option>2026</option>
+        <option>2025</option>
+      </select>
+
+      <select id="academic-period">
+        <option>Septiembre - Diciembre</option>
+        <option>Mayo - Agosto</option>
+        <option>Enero - Abril</option>
+      </select>
+    </div>
+
+    <div class="course-grade">
+
+      <button class="course-title" onclick="toggleGrade(this)">
+        <strong>ENTORNO VIRTUAL DE APRENDIZAJE</strong>
+        <span>EDV-001-1</span>
+      </button>
+
+      <div class="grade-details">
+        <div class="grade-row">
+          <span>Primer parcial</span>
+          <strong>11</strong>
+        </div>
+
+        <div class="grade-row">
+          <span>Segundo parcial</span>
+          <strong>14</strong>
+        </div>
+
+        <div class="grade-row">
+          <b>Máximos puntos posibles</b>
+          <strong>95</strong>
+        </div>
+
+        <div class="grade-row">
+          <b>Se recomienda retirar</b>
+          <strong>No</strong>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="course-grade">
+      <button class="course-title" onclick="toggleGrade(this)">
+        <strong>FÍSICA GENERAL</strong>
+        <span>FIS-011-2</span>
+      </button>
+      <div class="grade-details">
+        <div class="grade-row">
+          <span>Primer parcial</span>
+          <strong>11</strong>
+        </div>
+
+        <div class="grade-row">
+          <span>Segundo parcial</span>
+          <strong>14</strong>
+        </div>
+
+        <div class="grade-row">
+          <b>Máximos puntos posibles</b>
+          <strong>95</strong>
+        </div>
+
+        <div class="grade-row">
+          <b>Se recomienda retirar</b>
+          <strong>No</strong>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="course-grade">
+      <button class="course-title" onclick="toggleGrade(this)">
+        <strong>INTRODUCCIÓN A LA INGENIERÍA</strong>
+        <span>ING-001-1</span>
+      </button>
+      <div class="grade-details">
+        <div class="grade-row">
+          <span>Primer parcial</span>
+          <strong>11</strong>
+        </div>
+
+        <div class="grade-row">
+          <span>Segundo parcial</span>
+          <strong>14</strong>
+        </div>
+
+        <div class="grade-row">
+          <b>Máximos puntos posibles</b>
+          <strong>95</strong>
+        </div>
+
+        <div class="grade-row">
+          <b>Se recomienda retirar</b>
+          <strong>No</strong>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="course-grade">
+      <button class="course-title" onclick="toggleGrade(this)">
+        <strong>MATEMÁTICA BÁSICA</strong>
+        <span>MAT-019-1</span>
+      </button>
+      <div class="grade-details">
+        <div class="grade-row">
+          <span>Primer parcial</span>
+          <strong>11</strong>
+        </div>
+
+        <div class="grade-row">
+          <span>Segundo parcial</span>
+          <strong>14</strong>
+        </div>
+
+        <div class="grade-row">
+          <b>Máximos puntos posibles</b>
+          <strong>95</strong>
+        </div>
+
+        <div class="grade-row">
+          <b>Se recomienda retirar</b>
+          <strong>No</strong>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+      <section class="page" id="page-cuenta">
+
+  <div class="account-container">
+
+    <h3>Estado de cuenta</h3>
+
+    <div class="account-table">
+
+      <div class="account-head">
+        <span></span>
+        <strong>Pesos</strong>
+        <strong>Dólares</strong>
+      </div>
+
+      <div class="account-row">
+        <span class="account-label overdue">Saldo vencido</span>
+        <span class="account-value">26632.50</span>
+        <span class="account-value">0.00</span>
+      </div>
+
+      <div class="account-row">
+        <span class="account-label pending">Saldo no vencido</span>
+        <span class="account-value">8877.50</span>
+        <span class="account-value">0.00</span>
+      </div>
+
+      <div class="account-row">
+        <span class="account-label positive">Saldo a favor</span>
+        <span class="account-value">0.00</span>
+        <span class="account-value">0.00</span>
+      </div>
+
+      <div class="account-row">
+        <span class="account-label credit">Crédito</span>
+        <span class="account-value">35510.00</span>
+        <span class="account-value">0.00</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="page" id="page-eva">
+
+  <div class="eva-container">
+
+    <h1>Dimensiones del EVA</h1>
+    <p class="eva-subtitle">
+      Explora las cinco dimensiones del Entorno Virtual de Aprendizaje.
+    </p>
+
+    <div class="eva-layout">
+
+      <div class="eva-description" id="eva-description">
+        <div class="eva-icon">⛤</div>
+        <h2>Dimensiones del EVA</h2>
+        <p>Selecciona una dimensión para visualizar su descripción.</p>
+      </div>
+
+      <div class="eva-buttons">
+
+        <button class="eva-button" data-index="0">
+          Dimensión Tecnológica
+          <span>›</span>
+        </button>
+
+        <button class="eva-button" data-index="1">
+          Dimensión Pedagógica
+          <span>›</span>
+        </button>
+
+        <button class="eva-button" data-index="2">
+          Dimensión Comunicativa
+          <span>›</span>
+        </button>
+
+        <button class="eva-button" data-index="3">
+          Dimensión Organizativa
+          <span>›</span>
+        </button>
+
+        <button class="eva-button" data-index="4">
+          Dimensión Evaluativa
+          <span>›</span>
+        </button>
+
+      </div>
+
+    </div>
+  </div>
+
+</section>
+
+  </main>
+</body>
+</html>
+<div id="login-screen">
+  <div class="login-box">
+    <h2>Por favor inicia sesión</h2>
+
+    <p>Portal estudiantil UCE</p>
+
+    <form id="demo-login">
+      <div class="login-row">
+        <label for="usuario">Nombre de usuario:</label>
+        <input
+          id="usuario"
+          type="text"
+          placeholder="Usuario"
+          autocomplete="off"
+          required
+        >
+      </div>
+
+      <div class="login-row">
+        <label for="clave">Contraseña</label>
+        <input
+          id="clave"
+          type="password"
+          placeholder="contraseña"
+          autocomplete="off"
+          required
+        >
+      </div>
+
+      <div class="login-buttons">
+        <button type="submit">Acceder</button>
+        <button type="button" id="cancelar">Cancelar</button>
+      </div>
+    </form>
+  </div>
+</div>
